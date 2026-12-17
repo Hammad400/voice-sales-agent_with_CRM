@@ -1,0 +1,12 @@
+httpx
+python-dotenv
+mcp>=1.9,<2
+langgraph
+langchain-core
+langchain-ollama
+langchain-mcp-adapters
+faster-whisper
+gradio
+pyttsx3
+langchain-google-genai   # only needed for LLM_PROVIDER=gemini
+# Optional, nicer voice: piper-tts
